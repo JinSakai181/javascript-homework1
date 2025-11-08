@@ -1,0 +1,10 @@
+const name = "Jason";
+const username = "Diaz";
+const phonenumber = "774431032";
+let age = "20";
+const email = "jasondiaz123@gmail.com";
+const gender = "male";
+const isAdult = "18";
+console.log(name, username, age, email, gender, isAdult, phonenumber);
+console.log("%cisAdult: 18", "color:yellow");
+console.log("%cphonenumber:774431032", "color: red");
